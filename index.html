@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shigri Fitness | Premium Gym & Training Center</title>
+    <meta name="description" content="Join Shigri Fitness, a modern premium gym for strength training, fat loss transformation, and personal coaching in Islamabad.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome / Icons (Via CDN) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">SHIGRI <span>FITNESS</span></a>
+            
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#memberships">Memberships</a></li>
+                <li><a href="#trainers">Trainers</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="#memberships" class="btn btn-primary">Join Now</a>
+                <button class="mobile-menu-btn" id="mobile-menu-btn">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MOBILE MENU OVERLAY -->
+    <div class="mobile-menu-overlay" id="mobile-menu">
+        <button class="close-menu-btn" id="close-menu-btn"><i class="fa-solid fa-xmark"></i></button>
+        <ul class="mobile-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#memberships">Memberships</a></li>
+            <li><a href="#trainers">Trainers</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#memberships" class="btn btn-primary" style="margin-top: 1rem; width: 100%;">Join Now</a></li>
+        </ul>
+    </div>
+
+    <!-- 1. HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="reveal-up">Transform Your Body Into Its <span>Strongest Version</span></h1>
+            <p class="reveal-up delay-1">Join a premium fitness experience designed to help you build strength, lose fat, and achieve elite-level results.</p>
+            <div class="hero-buttons reveal-up delay-2">
+                <a href="#memberships" class="btn btn-primary btn-large">Join Now</a>
+                <a href="#contact" class="btn btn-outline btn-large">Book Free Trial</a>
+            </div>
+        </div>
+        <!-- Floating Stats -->
+        <div class="floating-stats-container container reveal-up delay-3">
+            <div class="stat-card glass-card">
+                <h3>5K+</h3>
+                <p>Members</p>
+            </div>
+            <div class="stat-card glass-card">
+                <h3>10+</h3>
+                <p>Expert Trainers</p>
+            </div>
+            <div class="stat-card glass-card">
+                <h3>98%</h3>
+                <p>Client Satisfaction</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. ABOUT SECTION -->
+    <section id="about" class="about section-padding">
+        <div class="container about-grid">
+            <div class="about-image-wrapper reveal-left">
+                <!-- Using the generated image dynamically, we'll set its source via CSS or placeholder -->
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1536922246289-88c42f957773?auto=format&fit=crop&w=800&q=80" alt="Modern Premium Gym Interior">
+                </div>
+                <div class="experience-badge glass-card">
+                    <span class="number">10+</span>
+                    <span class="text">Years<br>Experience</span>
+                </div>
+            </div>
+            <div class="about-text reveal-right">
+                <h4 class="section-subtitle">Our Story</h4>
+                <h2 class="section-title">Build Strength. Transform Your Body. <span>Unlock Your Peak.</span></h2>
+                <p>SHIGRI FITNESS is a modern premium fitness gym focused on strength training, fat loss transformation, bodybuilding, personal training, and functional fitness. We combine expert coaching, advanced equipment, and a motivating environment to help members achieve real physical transformation.</p>
+                
+                <div class="features-list">
+                    <div class="feature-item">
+                        <i class="fa-solid fa-dumbbell"></i>
+                        <span>Modern Equipment</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa-solid fa-user-tie"></i>
+                        <span>Certified Trainers</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa-solid fa-clipboard-list"></i>
+                        <span>Personalized Programs</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa-solid fa-pump-soap"></i>
+                        <span>Hygiene & Clean Environment</span>
+                    </div>
+                </div>
+                <a href="#about-more" class="btn btn-primary mt-2">Discover More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. SERVICES SECTION -->
+    <section id="services" class="services section-padding bg-secondary">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <h4 class="section-subtitle">What We Offer</h4>
+                <h2 class="section-title">Premium Fitness <span>Services</span></h2>
+                <p>Everything you need to reach your peak performance.</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card glass-card reveal-up delay-1">
+                    <div class="service-icon"><i class="fa-solid fa-user-shield"></i></div>
+                    <h3>Personal Training</h3>
+                    <p>1-on-1 expert guidance tailored to your specific body goals and fitness level.</p>
+                    <a href="#" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card glass-card reveal-up delay-2">
+                    <div class="service-icon"><i class="fa-solid fa-fire"></i></div>
+                    <h3>Weight Loss Programs</h3>
+                    <p>Science-backed fat loss protocols combining HIIT, cardio, and nutrition.</p>
+                    <a href="#" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card glass-card reveal-up delay-3">
+                    <div class="service-icon"><i class="fa-solid fa-dumbbell"></i></div>
+                    <h3>Strength & Muscle</h3>
+                    <p>Advanced bodybuilding and powerlifting plans to maximize hypertrophy.</p>
+                    <a href="#" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <!-- Service 4 -->
+                <div class="service-card glass-card reveal-up delay-1">
+                    <div class="service-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+                    <h3>Functional Fitness</h3>
+                    <p>Improve mobility, agility, and cardiovascular endurance for real-world strength.</p>
+                    <a href="#" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <!-- Service 5 -->
+                <div class="service-card glass-card reveal-up delay-2">
+                    <div class="service-icon"><i class="fa-solid fa-apple-whole"></i></div>
+                    <h3>Nutrition Coaching</h3>
+                    <p>Customized meal plans designed to fuel your workouts and accelerate recovery.</p>
+                    <a href="#" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <!-- Service 6 -->
+                <div class="service-card glass-card reveal-up delay-3">
+                    <div class="service-icon"><i class="fa-solid fa-users"></i></div>
+                    <h3>Group Classes</h3>
+                    <p>High-energy group sessions that keep you motivated and accountable.</p>
+                    <a href="#" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. WHY CHOOSE US -->
+    <section id="why-us" class="why-us section-padding">
+        <div class="container">
+            <div class="why-grid">
+                <div class="why-content reveal-left">
+                    <h4 class="section-subtitle">The Shigri Fitness Advantage</h4>
+                    <h2 class="section-title">Why We Are The <span>Best Choice</span></h2>
+                    <p>We are more than just a gym. We are a community dedicated to excellence, providing the highest tier of fitness equipment, coaching, and environment.</p>
+                    
+                    <div class="counter-grid mt-2">
+                        <div class="counter-box">
+                            <h3 class="counter" data-target="5000">0</h3>
+                            <span>+ Active Members</span>
+                        </div>
+                        <div class="counter-box">
+                            <h3 class="counter" data-target="1200">0</h3>
+                            <span>+ Transformations</span>
+                        </div>
+                        <div class="counter-box">
+                            <h3 class="counter" data-target="15">0</h3>
+                            <span>+ Expert Coaches</span>
+                        </div>
+                        <div class="counter-box">
+                            <h3 class="counter" data-target="24">0</h3>
+                            <span>/7 Support</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="why-features-grid reveal-right">
+                    <div class="why-feature-card">
+                        <div class="icon"><i class="fa-solid fa-star"></i></div>
+                        <h4>Elite Trainers</h4>
+                    </div>
+                    <div class="why-feature-card">
+                        <div class="icon"><i class="fa-solid fa-chart-line"></i></div>
+                        <h4>Custom Plans</h4>
+                    </div>
+                    <div class="why-feature-card">
+                        <div class="icon"><i class="fa-solid fa-utensils"></i></div>
+                        <h4>Nutrition Guide</h4>
+                    </div>
+                    <div class="why-feature-card">
+                        <div class="icon"><i class="fa-solid fa-bolt"></i></div>
+                        <h4>Fast Results</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. TRANSFORMATIONS (Carousel Structure) -->
+    <section id="transformations" class="transformations section-padding bg-secondary">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <h4 class="section-subtitle">Real Results</h4>
+                <h2 class="section-title">Client <span>Transformations</span></h2>
+                <p>See what's possible when dedication meets expert guidance.</p>
+            </div>
+            
+            <div class="transformation-slider reveal-up delay-1">
+                <div class="transformation-card glass-card">
+                    <div class="before-after">
+                        <!-- Placeholders for before/after since image generation failed due to quota -->
+                        <div class="image-box before">
+                            <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=800&q=80" alt="Before">
+                            <span class="label">Before</span>
+                        </div>
+                        <div class="image-box after">
+                            <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=800&q=80" alt="After">
+                            <span class="label">After</span>
+                        </div>
+                    </div>
+                    <div class="trans-info">
+                        <h3>John's 12-Week Fat Loss</h3>
+                        <p>Lost 25 lbs of fat while preserving muscle mass through our customized weight loss program.</p>
+                    </div>
+                </div>
+                <!-- Additional slider items can be dynamically populated or added here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. MEMBERSHIPS -->
+    <section id="memberships" class="pricing section-padding">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <h4 class="section-subtitle">Pricing Plans</h4>
+                <h2 class="section-title">Choose Your <span>Membership</span></h2>
+            </div>
+            
+            <div class="pricing-grid">
+                <!-- Basic -->
+                <div class="pricing-card glass-card reveal-up delay-1">
+                    <h3>Monthly Plan</h3>
+                    <div class="price"><span>$</span>49<span>/mo</span></div>
+                    <ul class="pricing-features">
+                        <li><i class="fa-solid fa-check"></i> Access to gym floor</li>
+                        <li><i class="fa-solid fa-check"></i> Locker room access</li>
+                        <li><i class="fa-solid fa-check"></i> Basic fitness assessment</li>
+                        <li class="disabled"><i class="fa-solid fa-xmark"></i> Group classes</li>
+                        <li class="disabled"><i class="fa-solid fa-xmark"></i> Personal trainer</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline">Get Membership</a>
+                </div>
+                
+                <!-- Recommended -->
+                <div class="pricing-card glass-card recommended reveal-up delay-2">
+                    <div class="popular-badge">Most Popular</div>
+                    <h3>Quarterly Plan</h3>
+                    <div class="price"><span>$</span>129<span>/3mo</span></div>
+                    <ul class="pricing-features">
+                        <li><i class="fa-solid fa-check"></i> All Monthly features</li>
+                        <li><i class="fa-solid fa-check"></i> Unlimited group classes</li>
+                        <li><i class="fa-solid fa-check"></i> 1 Free PT session/month</li>
+                        <li><i class="fa-solid fa-check"></i> Nutritional guidelines</li>
+                        <li class="disabled"><i class="fa-solid fa-xmark"></i> Dedicated 1-on-1 PT</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary">Get Membership</a>
+                </div>
+                
+                <!-- VIP -->
+                <div class="pricing-card glass-card reveal-up delay-3">
+                    <h3>VIP Personal Training</h3>
+                    <div class="price"><span>$</span>299<span>/mo</span></div>
+                    <ul class="pricing-features">
+                        <li><i class="fa-solid fa-check"></i> Full gym & class access</li>
+                        <li><i class="fa-solid fa-check"></i> 3 PT sessions per week</li>
+                        <li><i class="fa-solid fa-check"></i> Custom nutrition plan</li>
+                        <li><i class="fa-solid fa-check"></i> 24/7 Trainer support</li>
+                        <li><i class="fa-solid fa-check"></i> Free supplements sample</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline">Get Membership</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. TRAINERS -->
+    <section id="trainers" class="trainers section-padding bg-secondary">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <h4 class="section-subtitle">Our Experts</h4>
+                <h2 class="section-title">Meet Your <span>Coaches</span></h2>
+            </div>
+            
+            <div class="trainers-grid">
+                <!-- Trainer 1 -->
+                <div class="trainer-card reveal-up delay-1">
+                    <div class="trainer-img">
+                        <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?auto=format&fit=crop&w=600&q=80" alt="Trainer">
+                        <div class="trainer-socials">
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h3>Marcus Steele</h3>
+                        <span>Head Strength Coach</span>
+                    </div>
+                </div>
+                
+                <!-- Trainer 2 -->
+                <div class="trainer-card reveal-up delay-2">
+                    <div class="trainer-img">
+                        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=600&q=80" alt="Trainer">
+                        <div class="trainer-socials">
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h3>Sarah Jenkins</h3>
+                        <span>Functional Fitness Expert</span>
+                    </div>
+                </div>
+                
+                <!-- Trainer 3 -->
+                <div class="trainer-card reveal-up delay-3">
+                    <div class="trainer-img">
+                        <img src="https://images.unsplash.com/photo-1581009137042-c552e485697a?auto=format&fit=crop&w=600&q=80" alt="Trainer">
+                        <div class="trainer-socials">
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h3>David Chen</h3>
+                        <span>Bodybuilding Pro</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. TESTIMONIALS -->
+    <section class="testimonials section-padding">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <h4 class="section-subtitle">Reviews</h4>
+                <h2 class="section-title">What Members <span>Say</span></h2>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial-card glass-card reveal-up delay-1">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>"Best gym experience with professional trainers. The equipment is top-notch and the environment is incredibly motivating."</p>
+                    <div class="client-info">
+                        <h4>Alex M.</h4>
+                    </div>
+                </div>
+                <div class="testimonial-card glass-card reveal-up delay-2">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>"Amazing transformation journey. The customized nutrition plans combined with expert coaching helped me lose 20kg safely."</p>
+                    <div class="client-info">
+                        <h4>Priya S.</h4>
+                    </div>
+                </div>
+                <div class="testimonial-card glass-card reveal-up delay-3">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>"Highly motivating environment and modern equipment. I love the functional fitness classes here."</p>
+                    <div class="client-info">
+                        <h4>Tariq J.</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. FAQ SECTION -->
+    <section class="faq section-padding bg-secondary">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <h4 class="section-subtitle">Queries</h4>
+                <h2 class="section-title">Frequently Asked <span>Questions</span></h2>
+            </div>
+            
+            <div class="faq-container reveal-up delay-1">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Do you offer personal training?</h3>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we offer elite 1-on-1 personal training tailored to your specific fitness goals, including customized workout and nutrition plans.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What are the membership charges?</h3>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Our plans start from $49/month for basic access. We also offer Quarterly and VIP plans. Check our Memberships section for full details.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Is there a free trial available?</h3>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! We offer a 1-day free trial pass for local residents so you can experience our premium facilities before committing.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Are beginners welcome?</h3>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely. Our community is inclusive, and our trainers are experts at helping beginners build a safe and effective fitness foundation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. CONTACT SECTION -->
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <h4 class="section-subtitle">Get In Touch</h4>
+                <h2 class="section-title">Start Your <span>Journey</span></h2>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-info reveal-left">
+                    <div class="contact-card glass-card">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <h4>Visit Us</h4>
+                            <p>Main City Road, Islamabad, Pakistan</p>
+                        </div>
+                    </div>
+                    <div class="contact-card glass-card">
+                        <i class="fa-solid fa-phone"></i>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>+92 300 1234567</p>
+                        </div>
+                    </div>
+                    <div class="contact-card glass-card">
+                        <i class="fa-solid fa-envelope"></i>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p>contact@shigrifitness.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="map-container mt-2">
+                        <!-- Embedded Google Map Placeholder -->
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d106263.30058223946!2d72.98064111367064!3d33.616335122176414!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38dfbfd07891722f%3A0x6059515c3bdb02b6!2sIslamabad%2C%20Islamabad%20Capital%20Territory%2C%20Pakistan!5e0!3m2!1sen!2s!4v1700000000000!5m2!1sen!2s" width="100%" height="250" style="border:0; border-radius: 12px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+                
+                <div class="contact-form glass-card reveal-right">
+                    <h3>Send a Message</h3>
+                    <form id="contactForm" onsubmit="event.preventDefault(); alert('Message sent successfully!');">
+                        <div class="input-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="input-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="input-group">
+                            <input type="tel" placeholder="Phone Number" required>
+                        </div>
+                        <div class="input-group">
+                            <select required>
+                                <option value="" disabled selected>Select Service</option>
+                                <option value="pt">Personal Training</option>
+                                <option value="membership">Membership Inquiry</option>
+                                <option value="trial">Free Trial</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. FOOTER -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo">SHIGRI <span>FITNESS</span></a>
+                <p>Build Strength. Transform Your Body. Unlock Your Peak.</p>
+                <div class="social-links">
+                    <a href="https://instagram.com/shigrifitness" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://facebook.com/shigrifitness" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://tiktok.com/@shigrifitness" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="https://youtube.com/@shigrifitness" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#memberships">Pricing Plans</a></li>
+                    <li><a href="#trainers">Our Team</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#">Personal Training</a></li>
+                    <li><a href="#">Weight Loss</a></li>
+                    <li><a href="#">Strength & Muscle</a></li>
+                    <li><a href="#">Functional Fitness</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-newsletter">
+                <h4>Newsletter</h4>
+                <p>Subscribe for fitness tips and exclusive offers.</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault();">
+                    <input type="email" placeholder="Email Address" required>
+                    <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Shigri Fitness. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/923001234567" class="whatsapp-float" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- JS -->
+    <script src="main.js"></script>
+</body>
+</html>
